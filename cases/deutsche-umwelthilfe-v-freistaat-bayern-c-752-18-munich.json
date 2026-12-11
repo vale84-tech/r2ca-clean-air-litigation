@@ -2,7 +2,7 @@
  "slug": "deutsche-umwelthilfe-v-freistaat-bayern-c-752-18-munich",
  "name": "Deutsche Umwelthilfe v Freistaat Bayern (C-752/18) – enforcement of the Munich air quality plan judgment",
  "year": 2012,
- "date": "9 October 2012 (Verwaltungsgericht München, judgment); 21 June 2016 and 27 February 2017 (threats of penalty payments); 26 October 2017 and 28 January 2018 (penalty payments imposed); 9 November 2018 (reference to the CJEU by the Bayerischer Verwaltungsgerichtshof); 19 December 2019 (CJEU, Grand Chamber)",
+ "date": "9 October 2012 (Verwaltungsgericht München, judgment); 21 June 2016 and 27 February 2017 (threats of penalty payments); 26 October 2017 and 28 January 2018 (penalty payments imposed); 9 November 2018 (reference to the CJEU by the Bayerischer Verwaltungsgerichtshof); 19 December 2019 (CJEU, Grand Chamber); 27 August 2020 (Bayerischer Verwaltungsgerichtshof, application for coercive measures rejected); 21 March 2024 (Bayerischer Verwaltungsgerichtshof, judgment 22 A 23.40047); 18 September 2024 (Bundesverwaltungsgericht)",
  "status": "Decided",
  "geography": {
   "country": "Germany",
@@ -10,7 +10,7 @@
  },
  "jurisdiction": {
   "type": "CJEU",
-  "court": "Verwaltungsgericht München (Munich Administrative Court); Bayerischer Verwaltungsgerichtshof (Higher Administrative Court of Bavaria); Court of Justice of the European Union (CJEU) – Grand Chamber (preliminary ruling)"
+  "court": "Verwaltungsgericht München (Munich Administrative Court); Bayerischer Verwaltungsgerichtshof (Higher Administrative Court of Bavaria); Court of Justice of the European Union (CJEU) – Grand Chamber (preliminary ruling); Bundesverwaltungsgericht (Federal Administrative Court)"
  },
  "docket": "C-752/18",
  "description": "By a final judgment of 9 October 2012, delivered in an action brought by the environmental association Deutsche Umwelthilfe, the Verwaltungsgericht München ordered the Land of Bavaria to amend the air quality plan for Munich so as to include the measures necessary to comply as soon as possible with the annual NO2 limit value, which was exceeded, sometimes very considerably, on several kilometres of road in the city. As the Land did not comply, the courts threatened and then imposed penalty payments (EUR 10,000 threatened in 2016; EUR 2,000 to 4,000 threatened by the Bayerischer Verwaltungsgerichtshof on 27 February 2017, including for the failure to provide for traffic bans on certain diesel vehicles; EUR 4,000 imposed on 26 October 2017 and again on 28 January 2018). Representatives of the Land, including its Minister-President, publicly stated that they would not comply. The Verwaltungsgericht dismissed Deutsche Umwelthilfe’s application for the coercive detention of the Bavarian Minister for the Environment or of the Minister-President; on appeal, the Bayerischer Verwaltungsgerichtshof asked the CJEU whether EU law requires or authorises such detention, since penalty payments paid by the Land into its own budget had no deterrent effect.",
@@ -22,7 +22,7 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0752"
   },
   {
-   "label": "Bayerischer Verwaltungsgerichtshof – judgment of 21 March 2024, 22 A 23.40047 (press release)",
+   "label": "Bayerischer Verwaltungsgerichtshof – judgment of 21 March 2024, 22 A 23.40047",
    "url": "https://verwaltungsgerichtsbarkeit.bayern.de/mam/gerichte/bayvgh/presse/bayvgh_-_22_a_23.40047.pdf"
   },
   {

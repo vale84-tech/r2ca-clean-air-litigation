@@ -133,7 +133,7 @@
       .on("mousemove", function (ev, d) {
         var n = byCountry[d.id] || 0;
         tip.hidden = false;
-        tip.innerHTML = "<b>" + esc(d.properties.name) + "</b><br>" + n + (n === 1 ? " case" : " cases") + (n ? " — click to filter" : "");
+        tip.innerHTML = "<b>" + esc(n ? countryName(d.id) : d.properties.name) + "</b><br>" + n + (n === 1 ? " case" : " cases") + (n ? " — click to filter" : "");
         var x = Math.min(ev.clientX + 14, window.innerWidth - 200);
         tip.style.left = x + "px";
         tip.style.top = (ev.clientY + 14) + "px";
@@ -258,23 +258,40 @@
   }
 
   /* ---------- dettaglio ---------- */
+  var lastSlug = null;
+
+  /* porta un elemento in cima allo schermo, sotto la barra fissa quando c'è */
+  function scrollToEl(el) {
+    var bar = document.querySelector(".topbar");
+    var off = bar && getComputedStyle(bar).position === "sticky" ? bar.offsetHeight + 12 : 12;
+    var y = el.getBoundingClientRect().top + window.scrollY - off;
+    window.scrollTo({ top: Math.max(0, y), behavior: "auto" });
+  }
+
   function route() {
     var m = /^#case-([a-z0-9-]+)$/.exec(location.hash || "");
     var detail = document.getElementById("view-detail");
     var listView = document.getElementById("view-list");
     if (!m) {
+      var fromDetail = !detail.hidden;
       detail.hidden = true; listView.hidden = false;
       renderList();
+      if (fromDetail) {
+        /* tornando da una scheda si torna al caso nell'elenco, non all'inizio della pagina */
+        var item = lastSlug && document.querySelector('#case-list a[href="#case-' + lastSlug + '"]');
+        scrollToEl(item || listView);
+        if (item) item.focus({ preventScroll: true });
+      }
       return;
     }
     var c = state.cases.filter(function (x) { return x.slug === m[1]; })[0];
     if (!c) { location.hash = ""; return; }
+    lastSlug = c.slug;
     listView.hidden = true;
     detail.hidden = false;
     detail.innerHTML = renderDetail(c);
-    detail.querySelector(".back-link").focus();
-    var y = document.getElementById("database").getBoundingClientRect().top + window.scrollY - 80;
-    window.scrollTo({ top: y, behavior: "auto" });
+    detail.querySelector(".back-link").focus({ preventScroll: true });
+    scrollToEl(detail);
   }
 
   /* schede collegate: quelle indicate nella scheda e quelle che la indicano */
@@ -316,7 +333,7 @@
       (rel ? '<div class="related-box"><h4>Related entries</h4><ul class="related-list">' + rel + "</ul></div>" : "") +
       '<p class="disclaimer"><b>Disclaimer.</b> The abstracts in this database are summaries prepared for research and teaching purposes only. They are not official texts and do not constitute legal advice: for any use, refer exclusively to the official texts of the decisions.</p>' +
       (srcs ? "<h4>Sources</h4><ul class=\"sources-list\">" + srcs + "</ul>" : "") +
-      "<h4>How to cite this entry</h4><p class=\"cite-box\">R2CA — The Right to Clean Air, <i>Clean Air Litigation Database</i>, University of Turin, entry “" + esc(c.name) + "”.</p>" +
+      "<h4>How to cite this entry</h4><p class=\"cite-box\">R2CA — The Right to Clean Air, <i>Clean Air Litigation Database</i>, University of Turin, entry “" + esc(c.name) + "”, " + esc(location.href.replace(/[?#].*$/, "") + "#case-" + c.slug) + ", accessed " + esc(new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })) + ".</p>" +
       "</div></div>";
   }
 })();

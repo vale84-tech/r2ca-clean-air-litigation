@@ -2,7 +2,7 @@
  "slug": "national-green-tribunal-india-vardhaman-kaushik-v-union-of-india-delhi",
  "name": "National Green Tribunal (India) – Vardhaman Kaushik v Union of India (Delhi/NCR, air quality)",
  "year": 2014,
- "date": "Original Application no. 21 of 2014; orders of 26 November 2014, 19 February 2015, 16 March 2015 and 7 April 2015; upheld by the Supreme Court of India by order of 29 October 2018",
+ "date": "Original Application no. 21 of 2014; orders of 26 November 2014, 19 February 2015, 16 March 2015, 7 April 2015 and 10 November 2016; upheld by the Supreme Court of India by order of 29 October 2018; Supreme Court orders of 12 August 2025 and 17 December 2025 (ban partly suspended); 12 March 2026 (Supreme Court, M.C. Mehta writ petition formally disposed of and five suo motu writ petitions registered in its place); 6 November 2026 (Supreme Court, SMW(C) No. 11/2026)",
  "status": "Decided — enforcement ongoing",
  "geography": {
   "country": "India",
@@ -14,7 +14,7 @@
  },
  "docket": "Original Application no. 21 of 2014",
  "description": "Application (Original Application no. 21 of 2014) filed by Vardhaman Kaushik before the National Green Tribunal seeking the adoption of measures against the severe air pollution in the Indian capital and the National Capital Region (NCR), concerning all the main sources of pollution (road traffic, waste burning, construction sites, coal-fired power plants, agricultural fires).",
- "outcome": "The NGT issued a series of orders (10 November 2016 and earlier) which imposed, among other things, a ban on circulation in the NCT of Delhi for petrol vehicles older than 15 years and diesel vehicles older than 10 years, in addition to measures concerning construction sites, waste burning and traffic management. The ban on diesel vehicles older than ten years was upheld by the Supreme Court of India in the M.C. Mehta case by order of 29 October 2018 and was partly suspended by the Supreme Court in 2025: by order of 12 August 2025 it barred coercive action against owners of such vehicles, and by order of 17 December 2025 it limited that protection to vehicles meeting BS-IV or later emission standards. The whole of the proceedings on air pollution in Delhi/NCR, originally brought within the case file M.C. Mehta v Union of India of 1985, was formally closed by the Supreme Court on 12 March 2026, with the simultaneous opening of a new suo motu proceeding entitled “Re: Issues of air pollution in National Capital Region” and the assignment of separate petition numbers to the pending applications. In November 2026, in those proceedings, the Supreme Court asked the authorities of Delhi and the neighbouring States to report on the steps taken to keep end-of-life vehicles out of the NCR.",
+ "outcome": "The NGT issued a series of orders (10 November 2016 and earlier) which imposed, among other things, a ban on circulation in the NCT of Delhi for petrol vehicles older than 15 years and diesel vehicles older than 10 years, in addition to measures concerning construction sites, waste burning and traffic management. The ban on diesel vehicles older than ten years was upheld by the Supreme Court of India in the M.C. Mehta case by order of 29 October 2018 and was partly suspended by the Supreme Court in 2025: by order of 12 August 2025 it barred coercive action against owners of such vehicles, and by order of 17 December 2025 it limited that protection to vehicles meeting BS-IV or later emission standards. The 1985 writ petition in M.C. Mehta v Union of India, within which the proceedings on air pollution in Delhi/NCR had been brought, was formally disposed of by the Supreme Court on 12 March 2026, with the simultaneous registration of five new suo motu writ petitions, each on a different aspect of air pollution in the National Capital Region, to which the pending applications still requiring consideration were transferred. In November 2026, in those proceedings, the Supreme Court asked the authorities of Delhi and the neighbouring States to report on the steps taken to keep end-of-life vehicles out of the NCR.",
  "topics": [],
  "sources": [
   {
@@ -28,6 +28,14 @@
   {
    "label": "Scroll.in – Supreme Court order on end-of-life vehicles in Delhi-NCR",
    "url": "https://scroll.in/latest/1089385/scroll_in"
+  },
+  {
+   "label": "Supreme Court of India – record of proceedings of 12 March 2026 in WP(C) No. 13029/1985 (judgment 2026 INSC 383)",
+   "url": "https://api.sci.gov.in/supremecourt/1985/63998/63998_1985_1_44_69169_Order_12-Mar-2026.pdf"
+  },
+  {
+   "label": "Supreme Court of India – order of 6 November 2026 in SMW(C) No. 11/2026",
+   "url": "https://api.sci.gov.in/supremecourt/2026/27317/27317_2026_1_11_75612_Order_06-Nov-2026.pdf"
   }
  ]
 }
