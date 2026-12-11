@@ -3,7 +3,7 @@
  "name": "Cannavacciuolo v Italy (“Terra dei Fuochi”)",
  "year": 2025,
  "date": "30 January 2025",
- "status": "Decided",
+ "status": "Decided — enforcement ongoing",
  "geography": {
   "country": "Italy",
   "iso_n3": "380"
@@ -14,12 +14,16 @@
  },
  "docket": "",
  "description": "Applications nos. 51567/14 and 3 others, joined, by residents of the so-called “Terra dei Fuochi” (an area of 2.9 million inhabitants between the provinces of Naples and Caserta) exposed for decades to the illegal dumping, burial and burning of waste by organised crime, with toxic emissions into the air (dioxins, PAHs, PM) and environmental contamination. Alleged violation of Articles 2 and 8 ECHR.",
- "outcome": "Violation of Article 2 ECHR (first application to a case of widespread, large-scale pollution). The “pilot judgment” procedure under Article 46 was activated for the first time in environmental matters: the State must adopt a comprehensive strategy (with existing and new measures), an independent monitoring mechanism and a public information platform. Precautionary approach: the violation was found even in the absence of scientific certainty as to the individual causal link.",
+ "outcome": "Violation of Article 2 ECHR (first application to a case of widespread, large-scale pollution). The “pilot judgment” procedure under Article 46 was activated for the first time in environmental matters: the State must adopt a comprehensive strategy (with existing and new measures), an independent monitoring mechanism and a public information platform. Precautionary approach: the violation was found even in the absence of scientific certainty as to the individual causal link. The question of just satisfaction (Article 41) was reserved as regards non-pecuniary damage, while EUR 20,000 was awarded jointly to each of two groups of applicants for costs and expenses. The judgment became final on 30 April 2025, and Italy has two years from that date to adopt the general measures; in March 2026 the Committee of Ministers welcomed the comprehensive strategy adopted by Italy, and supervision of execution continues.",
  "topics": [],
  "sources": [
   {
    "label": "hudoc.echr.coe.int",
    "url": "https://hudoc.echr.coe.int/eng?i=001-241395"
+  },
+  {
+   "label": "Council of Europe – “Terra dei Fuochi” pollution case: Italy's comprehensive strategy welcomed (March 2026)",
+   "url": "https://www.coe.int/en/web/portal/-/-terra-dei-fuochi-pollution-case-italy-s-comprehensive-strategy-to-implement-key-echr-ruling-welcomed"
   }
  ]
 }

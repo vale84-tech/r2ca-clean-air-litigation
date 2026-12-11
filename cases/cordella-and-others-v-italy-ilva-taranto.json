@@ -3,7 +3,7 @@
  "name": "Cordella and Others v Italy (Ilva Taranto)",
  "year": 2019,
  "date": "24 January 2019",
- "status": "Decided",
+ "status": "Decided — enforcement ongoing",
  "geography": {
   "country": "Italy",
   "iso_n3": "380"
@@ -14,12 +14,16 @@
  },
  "docket": "",
  "description": "Applications nos. 54414/13 and 54264/15 by 180 citizens residing in Taranto and neighbouring municipalities, who complained of the effects on health and the environment of the toxic emissions from the Ilva steel plant (dioxin, PCBs, PM10, benzo(a)pyrene, heavy metals). Alleged violation of Articles 2 (right to life), 8 (private and family life) and 13 (effective remedy) of the Convention.",
- "outcome": "Violation of Articles 8 and 13 ECHR. The Court held that the Italian authorities had not taken all the measures necessary to protect effectively the health and well-being of the applicants, and that the “salva-Ilva” decrees had deprived those concerned of effective remedies. The finding of a violation was held to constitute in itself sufficient just satisfaction for non-pecuniary damage; EUR 5,000 per application (two applications) was awarded for costs and expenses, and Italy was required to give prompt effect to the environmental plan.",
+ "outcome": "Violation of Articles 8 and 13 ECHR. The Court held that the Italian authorities had not taken all the measures necessary to protect effectively the health and well-being of the applicants, and that the “salva-Ilva” decrees had deprived those concerned of effective remedies. The finding of a violation was held to constitute in itself sufficient just satisfaction for non-pecuniary damage; EUR 5,000 per application (two applications) was awarded for costs and expenses, and Italy was required to give prompt effect to the environmental plan. Execution is still supervised by the Committee of Ministers under the enhanced procedure: in June 2026 the Committee noted with satisfaction that only a very limited number of the works provided for by the environmental plan remained to be carried out, stressed the growing urgency of ensuring that the plant no longer endangers health and the environment, and asked for updated information by the end of December 2026.",
  "topics": [],
  "sources": [
   {
    "label": "hudoc.echr.coe.int",
    "url": "https://hudoc.echr.coe.int/eng?i=001-189421"
+  },
+  {
+   "label": "HUDOC-EXEC – Cordella group, Committee of Ministers decision of June 2026 (1563rd meeting)",
+   "url": "https://hudoc.exec.coe.int/?i=004-52515"
   }
  ]
 }

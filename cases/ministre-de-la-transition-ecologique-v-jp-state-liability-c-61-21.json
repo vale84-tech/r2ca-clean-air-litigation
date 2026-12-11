@@ -14,12 +14,16 @@
  },
  "docket": "C-61/21",
  "description": "Reference for a preliminary ruling from the Cour administrative d'appel de Versailles (Administrative Court of Appeal of Versailles), in the appeal brought in a non-contractual liability action by a citizen residing in the Paris agglomeration (JP) against the French State for compensation for damage to health allegedly caused by the exceedance of the air quality limit values laid down by the successive European directives (80/779/EEC, 85/203/EEC, 96/62/EC, 1999/30/EC, 2008/50/EC), on the basis of the Francovich doctrine on State liability for infringement of EU law.",
- "outcome": "The CJEU excluded the State's liability in damages towards individuals: the air quality limit values imposed by the European directives are not intended to confer an individual right on individuals, but aim to protect public health as a whole through systemic instruments (in particular infringement proceedings). The Court therefore excluded that the mere exceedance of the limit values could found a right to compensation for individual damage, maintaining a cautious approach with regard to the possible configuration of an “environmental Francovich”.",
+ "outcome": "The CJEU excluded the State's liability in damages towards individuals: the air quality limit values imposed by the European directives are not intended to confer an individual right on individuals, but aim to protect public health as a whole through systemic instruments (in particular infringement proceedings). The Court therefore excluded that the mere exceedance of the limit values could found a right to compensation for individual damage, maintaining a cautious approach with regard to the possible configuration of an “environmental Francovich”. After the ruling, the Cour administrative d'appel de Versailles dismissed JP’s appeal on 23 May 2023: it found a fault of the State under French law, owing to the insufficient air quality measures in Île-de-France, but no sufficiently direct causal link with the claimant’s illnesses.",
  "topics": [],
  "sources": [
   {
    "label": "eur-lex.europa.eu",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0061"
+  },
+  {
+   "label": "Cour administrative d'appel de Versailles, 23 May 2023, no. 18VE01431 (ArianeWeb)",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CAA/decision/2023-05-23/18VE01431"
   }
  ]
 }

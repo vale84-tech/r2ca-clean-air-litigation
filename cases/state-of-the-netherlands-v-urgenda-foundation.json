@@ -14,12 +14,16 @@
  },
  "docket": "",
  "description": "The Urgenda Foundation and 886 Dutch citizens sought an order requiring the State to reduce greenhouse gas emissions (with direct effects on air quality and health) by 25-40% by 2020 compared with 1990 levels, in line with the 2007 IPCC report and with human rights protection obligations (Arts 2 and 8 ECHR).",
- "outcome": "Claim upheld in the final instance. The Hoge Raad upheld the decisions of the lower courts, ordering the State to reduce emissions by at least 25% by the end of 2020 compared with 1990. This was the first judgment in the world in which a government was legally bound to accelerate climate mitigation on the basis of human rights obligations; it created a global precedent for climate/clean air litigation.",
+ "outcome": "Claim upheld in the final instance. The Hoge Raad upheld the decisions of the lower courts, ordering the State to reduce emissions by at least 25% by the end of 2020 compared with 1990. This was the first judgment in the world in which a government was legally bound to accelerate climate mitigation on the basis of human rights obligations; it created a global precedent for climate/clean air litigation. According to the final figures of Statistics Netherlands (CBS), the target was met: emissions in 2020 were 25.5% below 1990 levels.",
  "topics": [],
  "sources": [
   {
    "label": "climatecasechart.com",
    "url": "https://climatecasechart.com/non-us-case/urgenda-foundation-v-kingdom-of-the-netherlands/"
+  },
+  {
+   "label": "CBS – Urgenda reduction target achieved in 2020 (9 February 2022)",
+   "url": "https://www.cbs.nl/en-gb/news/2022/06/urgenda-reduction-target-for-ghg-emissions-achieved-in-2020"
   }
  ]
 }

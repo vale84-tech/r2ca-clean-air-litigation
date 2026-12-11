@@ -1,6 +1,6 @@
 # Clean Air Litigation Database — istruzioni per Claude
 
-Sito statico del database del contenzioso sulla qualità dell'aria del progetto R2CA “The Right to Clean Air” dell'Università di Torino (https://hubtolaw.it/projects/r2ca-the-right-to-clean-air/). Il sito è in inglese; i contenuti sono della redazione del progetto, che scrive gli abstract in italiano e li pubblica in traduzione inglese. Il sito è in fase di anteprima.
+Sito statico del database del contenzioso sulla qualità dell'aria del progetto R2CA “The Right to Clean Air” dell'Università di Torino (https://hubtolaw.it/projects/r2ca-the-right-to-clean-air/). Il sito è in inglese; i contenuti sono della redazione del progetto, che scrive gli abstract in italiano e li pubblica in traduzione inglese. Il sito è pubblicato nella versione definitiva (dicembre 2026).
 
 ## Struttura del repository
 
@@ -74,7 +74,7 @@ Il backend è `git-gateway` con l'autenticazione PKCE di DecapBridge. Quattro ri
 ## Pubblicazione e controlli
 
 - Dopo ogni push, si segue l'esecuzione con `gh run watch` e si controlla il sito online (per esempio con `curl` su `data/cases.json`). GitHub Pages tiene le pagine in cache fino a circa 10 minuti.
-- In anteprima `site/index.html` contiene `<meta name="robots" content="noindex">`: si toglie al lancio ufficiale sul dominio definitivo, insieme alla decisione sugli indirizzi definitivi delle schede.
+- Dal lancio (dicembre 2026) `site/index.html` non ha più il `noindex` e i motori di ricerca possono indicizzare il sito; il pannello `/admin` resta escluso (`noindex` in `site/admin/index.html`). Non vanno reintrodotte diciture di “anteprima”.
 - Per un dominio personalizzato: Settings → Pages → Custom domain e record CNAME presso chi gestisce il dominio; poi si aggiornano `site_url` in `config.yml` e il “CMS URL” del sito su DecapBridge.
 
 ## Sicurezza

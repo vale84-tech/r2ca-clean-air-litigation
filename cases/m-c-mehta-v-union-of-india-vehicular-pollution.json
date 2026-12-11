@@ -2,7 +2,7 @@
  "slug": "m-c-mehta-v-union-of-india-vehicular-pollution",
  "name": "M.C. Mehta v Union of India (Vehicular Pollution)",
  "year": 1985,
- "date": "Writ petition since 1985; main orders 1991, 1998, 2001, 2018",
+ "date": "Writ petition since 1985; main orders 1991, 1998, 2001, 2018; petition closed on 12 March 2026",
  "status": "Decided",
  "geography": {
   "country": "India",
@@ -14,12 +14,20 @@
  },
  "docket": "",
  "description": "Public Interest Litigation (Writ Petition Civil no. 13029/1985) brought by the lawyer M.C. Mehta under Article 32 of the Indian Constitution for the protection of the fundamental right to a healthy environment (Art. 21 of the Constitution) in the face of the extremely high air pollution in Delhi and other metropolises, due largely to vehicular traffic and fuels.",
- "outcome": "The Supreme Court has issued dozens of orders over four decades, imposing: the introduction of unleaded petrol and catalytic converters, the conversion of Delhi’s public transport to CNG (2001, the first city in the world), the adoption of the Bharat Stage (BS) emission standards, the closure of polluting industries, a ban on firecrackers (2018) and anti-smog plans. Recognition of the constitutional right to clean air; a global leading case on the “right to clean air”.",
+ "outcome": "The Supreme Court has issued dozens of orders over four decades, imposing: the introduction of unleaded petrol and catalytic converters, the conversion of Delhi’s public transport to CNG (2001, the first city in the world), the adoption of the Bharat Stage (BS) emission standards, the closure of polluting industries, a ban on firecrackers (2018) and anti-smog plans. Recognition of the constitutional right to clean air; a global leading case on the “right to clean air”. On 12 March 2026 the Supreme Court formally closed the 1985 writ petition and directed the registration of five separate suo motu writ petitions on different aspects of air pollution in the National Capital Region, in which it continued in November 2026 to issue directions on vehicle emissions.",
  "topics": [],
  "sources": [
   {
    "label": "caseon.in",
    "url": "https://www.caseon.in/case/m-c-mehta-vs-union-of-india-ors"
+  },
+  {
+   "label": "Verdictum – Supreme Court directions on vehicular emissions in the NCR (November 2026)",
+   "url": "https://www.verdictum.in/app-lite/supreme-court/delhi-air-pollution-flags-sharp-rise-vehicular-emissions-responses-states-inter-state-vehicle-regulation-1625453"
+  },
+  {
+   "label": "Supreme Court of India – order of 6 November 2026 in SMW(C) No. 11/2026",
+   "url": "https://api.sci.gov.in/supremecourt/2026/27317/27317_2026_1_11_75612_Order_06-Nov-2026.pdf"
   }
  ]
 }

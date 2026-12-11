@@ -14,12 +14,16 @@
  },
  "docket": "C-375/21",
  "description": "Reference for a preliminary ruling from the Bulgarian Supreme Administrative Court: NGOs (Sdruzhenie Za Zemyata, Green Tank, NS) challenged the update of the IPPC permit for the “TETS Maritsa Iztok 2” thermal power plant, with derogations from the emission limit values (SO2), allowing less stringent values as provided for by Directive 2010/75/EU, in a region where the ambient air quality limit values for SO2 and PM10 were exceeded (infringement of Directive 2008/50/EC).",
- "outcome": "The CJEU held that, where the air quality limit values under Directive 2008/50/EC are exceeded, the competent authorities may not grant derogations from the emission limit values under Article 15(4) of Directive 2010/75/EU that would further aggravate the situation. Leading case on the coordination between the AQD (ambient air) and the IED (industrial emissions).",
+ "outcome": "The CJEU held that, where the air quality limit values under Directive 2008/50/EC are exceeded, the competent authorities may not grant derogations from the emission limit values under Article 15(4) of Directive 2010/75/EU that would further aggravate the situation. Leading case on the coordination between the Ambient Air Quality Directive and the Industrial Emissions Directive. In the national proceedings, the Administrative Court of Stara Zagora annulled the 2018 permit update and the derogations on 15 March 2024, after a remand by the Supreme Administrative Court; the Supreme Administrative Court upheld the annulment by final judgment of 18 May 2026, and the authority must now decide again in line with the CJEU ruling.",
  "topics": [],
  "sources": [
   {
    "label": "curia.europa.eu",
    "url": "https://curia.europa.eu/juris/liste.jsf?num=C-375/21"
+  },
+  {
+   "label": "Sabin Center – Za Zemiata and Green Tank v Executive Environment Agency (TPP Maritsa Iztok 2), national proceedings",
+   "url": "https://www.climatecasechart.com/document/association-za-zemiata-for-the-earth-access-to-justice-and-the-green-tank-hellenic-republic-v-executive-director-of-the-environment-executive-agency-tpp-maritsa-iztok-2-ead_3793"
   }
  ]
 }

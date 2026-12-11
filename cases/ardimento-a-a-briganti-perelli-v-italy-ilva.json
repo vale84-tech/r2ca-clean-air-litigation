@@ -3,18 +3,18 @@
  "name": "Ardimento, A.A., Briganti, Perelli v Italy (Ilva)",
  "year": 2022,
  "date": "5 May 2022",
- "status": "Decided",
+ "status": "Decided — enforcement ongoing",
  "geography": {
   "country": "Italy",
   "iso_n3": "380"
  },
  "jurisdiction": {
   "type": "ECtHR",
-  "court": "European Court of Human Rights (ECtHR) – First Section"
+  "court": "European Court of Human Rights (ECtHR) – First Section (Committee)"
  },
  "docket": "",
  "description": "Four twin judgments (applications nos. 4642/17 Ardimento and Others, 37277/16 A.A. and Others, 48820/19 Briganti and Others, 45242/17 Perelli and Others) brought by further citizens of Taranto and neighbouring municipalities against Italy over the continuing pollution from the emissions of the former Ilva plant, following the Cordella judgment of 2019.",
- "outcome": "Violation of Articles 8 and 13 ECHR confirmed. The Court found that, years after the Cordella judgment, the situation of serious pollution persists, as does the impasse of the Italian authorities in handling the environmental issue, with danger to the health of the population. The urgency of adopting the remediation measures provided for in the environmental plan was reiterated.",
+ "outcome": "Violation of Articles 8 and 13 ECHR confirmed. The Court found that, years after the Cordella judgment, the situation of serious pollution persists, as does the impasse of the Italian authorities in handling the environmental issue, with danger to the health of the population. The urgency of adopting the remediation measures provided for in the environmental plan was reiterated. Execution is supervised by the Committee of Ministers within the Cordella group of cases: supervision of A.A. and Others was closed on 5 December 2024 (Final Resolution CM/ResDH(2024)334) and that of Briganti and Others on 11 June 2026 (Final Resolution CM/ResDH(2026)136), while Ardimento and Others and Perelli and Others remain under enhanced supervision.",
  "topics": [],
  "sources": [
   {
@@ -32,6 +32,10 @@
   {
    "label": "HUDOC – Perelli and Others v Italy, no. 45242/17",
    "url": "https://hudoc.echr.coe.int/eng?i=001-217125"
+  },
+  {
+   "label": "HUDOC-EXEC – Cordella group, execution of the judgments (Committee of Ministers)",
+   "url": "https://hudoc.exec.coe.int/?i=004-52515"
   }
  ]
 }

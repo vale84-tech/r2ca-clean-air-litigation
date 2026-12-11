@@ -25,7 +25,6 @@
 
   --pending: #d44406;
   --enforce: #048567;
-  --preview: #b91734;
 
   --map-0: #e9ecef;
   --map-1: #b9cfe2;
@@ -59,7 +58,6 @@
 
     --pending: #e0793f;
     --enforce: #3fae8f;
-    --preview: #e06478;
 
     --map-0: #242b32;
     --map-1: #31465c;
@@ -90,7 +88,6 @@
 
   --pending: #e0793f;
   --enforce: #3fae8f;
-  --preview: #e06478;
 
   --map-0: #242b32;
   --map-1: #31465c;
@@ -162,11 +159,6 @@ button { font-family: var(--font); }
   padding: 7px 13px; border-radius: 6px; font-size: 13.5px; font-weight: 600; color: var(--grey);
 }
 .topnav a:hover { background: var(--sky); color: var(--blue); text-decoration: none; }
-.badge-preview {
-  font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-  color: var(--preview); border: 1.5px solid var(--preview);
-  border-radius: 4px; padding: 3px 9px; margin-left: 6px;
-}
 
 /* ---------- intro ---------- */
 .intro { padding-block: 34px 10px; }
@@ -180,11 +172,6 @@ button { font-family: var(--font); }
 .stat .n { display: block; font-size: 30px; font-weight: 700; color: var(--blue); line-height: 1; font-variant-numeric: tabular-nums; }
 .stat .l { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-top: 4px; }
 
-.sample-note {
-  margin-top: 22px; padding: 11px 16px; border-left: 4px solid var(--pending);
-  background: var(--card); border-radius: 0 8px 8px 0; font-size: 13px; box-shadow: var(--shadow);
-}
-.sample-note b { color: var(--ink); }
 
 /* ---------- mappa + pannello ---------- */
 .map-section { padding-block: 22px 8px; }

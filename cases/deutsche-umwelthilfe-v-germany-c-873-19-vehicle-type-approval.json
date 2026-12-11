@@ -14,12 +14,20 @@
  },
  "docket": "C-873/19",
  "description": "Reference for a preliminary ruling from the Administrative Court of Schleswig-Holstein: the environmental association Deutsche Umwelthilfe had challenged the EC type-approval granted by the Kraftfahrt-Bundesamt (KBA) to Volkswagen diesel vehicles equipped with a defeat device (the so-called “thermal window”) that reduced the effectiveness of the exhaust gas recirculation system outside a certain temperature range, in breach of the NOx emission limits of Regulation (EC) No 715/2007. The German court had denied the association standing to sue under domestic law.",
- "outcome": "The CJEU held that Article 9(3) of the Aarhus Convention, read in conjunction with Article 47 of the Charter of Fundamental Rights, precludes national rules that prevent an environmental protection association from challenging an EC type-approval decision potentially contrary to EU law. The Court further clarified that the derogation for defeat devices necessary to protect the engine from damage applies only where there are immediate risks and in the absence of alternative technical solutions.",
+ "outcome": "The CJEU held that Article 9(3) of the Aarhus Convention, read in conjunction with Article 47 of the Charter of Fundamental Rights, precludes national rules that prevent an environmental protection association from challenging an EC type-approval decision potentially contrary to EU law. The Court further clarified that the derogation for defeat devices necessary to protect the engine from damage applies only where there are immediate risks and in the absence of alternative technical solutions. Applying the ruling, the Verwaltungsgericht Schleswig held on 20 February 2023 that the 2016 approval was unlawful because of prohibited defeat devices, including the thermal window; the Oberverwaltungsgericht Schleswig-Holstein dismissed the appeals of the Kraftfahrt-Bundesamt and Volkswagen on 25 September 2025, without granting leave to appeal on points of law, and Volkswagen announced that it would challenge that refusal before the Bundesverwaltungsgericht.",
  "topics": [],
  "sources": [
   {
    "label": "eur-lex.europa.eu",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62019CJ0873"
+  },
+  {
+   "label": "Verwaltungsgericht Schleswig – press release on the DUH action (21 February 2023)",
+   "url": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/OVG/Presse/PI_VG/2023_02_21_Klage_DUH_erfolgreich.html"
+  },
+  {
+   "label": "LTO – Oberverwaltungsgericht Schleswig-Holstein, 4 LB 36/23 (25 September 2025)",
+   "url": "https://www.lto.de/recht/nachrichten/n/ovg-schleswig-holstein-4lb3623-abgasskandal-diesel-thermofenster-illegal-rueckruf-vw-droht"
   }
  ]
 }

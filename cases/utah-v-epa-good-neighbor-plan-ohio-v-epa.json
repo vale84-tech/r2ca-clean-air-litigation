@@ -14,12 +14,20 @@
  },
  "docket": "",
  "description": "Petitions by Ohio, Indiana, West Virginia, Utah and other States against the EPA’s “Good Neighbor Plan”, which required 23 States to adopt measures reducing NOx emissions from industrial sources in order to comply with the 2015 ozone standards (2015 Ozone NAAQS) and the “good neighbor” provision of the Clean Air Act (§ 110(a)(2)(D)(i)(I)), to protect the air quality of downwind States.",
- "outcome": "The Supreme Court (5–4) stayed the application of the plan on an interim basis (stay), finding it likely that the petitioners would succeed on the merits owing to the EPA’s failure to give adequate reasons. Subsequently the D.C. Circuit ordered a partial remand of the record to the EPA to respond to the States’ comments. A setback for federal regulation of transboundary ozone.",
+ "outcome": "The Supreme Court (5–4) stayed the application of the plan on an interim basis (stay), finding it likely that the petitioners would succeed on the merits owing to the EPA’s failure to give adequate reasons. Subsequently the D.C. Circuit ordered a partial remand of the record to the EPA to respond to the States’ comments. A setback for federal regulation of transboundary ozone. The court challenges have been held in abeyance since April 2025, while the EPA reconsiders the plan: as a first step it proposed in January 2026 to approve the implementation plans of eight States, and the draft final action was sent for White House review on 23 November 2026.",
  "topics": [],
  "sources": [
   {
    "label": "supremecourt.gov",
    "url": "https://www.supremecourt.gov/opinions/23pdf/23a349_0813.pdf"
+  },
+  {
+   "label": "EPA – interstate transport and the 2015 ozone NAAQS",
+   "url": "https://www.epa.gov/Cross-State-Air-Pollution/interstate-transport-2015-ozone-naaqs"
+  },
+  {
+   "label": "Harvard Environmental & Energy Law Program – Good Neighbor Plan regulatory tracker",
+   "url": "https://eelp.law.harvard.edu/tracker/cross-state-air-pollution-rule-history/"
   }
  ]
 }

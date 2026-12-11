@@ -14,7 +14,7 @@
  },
  "docket": "11 A 84/2016-109; 6 As 288/2016-146",
  "description": "Application by a resident of the agglomeration, the environmental association Čisté nebe and Frank Bold Society for the annulment of the air quality improvement programme (program zlepšování kvality ovzduší, PZKO) issued by the Ministry of the Environment on 14 April 2016 for the Ostrava/Karviná/Frýdek-Místek agglomeration (zone CZ08A). The Městský soud v Praze dismissed the application as unfounded (11 October 2016); the resident lodged a cassation complaint.",
- "outcome": "The Nejvyšší správní soud annulled the judgment of the Městský soud and parts II, IV and V of the operative part of the programme, remitting the matter to the Ministry, and dismissed the application for the remainder. It held that the reviewing court must examine whether the authority included, in good faith, all essential measures available and whether their implementation over time is likely to achieve the limit values, reviewing the final deadline only for arbitrariness or manifest unreasonableness; on that basis it accepted the end-2020 target. The programme was nevertheless deficient: its generic timing (“continuously until 2020”) did not allow its implementation to be monitored and it did not quantify the expected effect of each measure, as required by the Directive read together with Czech law; the Ministry had also failed to give a reasoned response to the conditions of the strategic environmental assessment requiring a timetable and the prioritisation of measures. The Court further doubted that the programme, which binds only State authorities, could reliably ensure its implementation. The judgment was published in the Court’s Collection of Decisions (no. 3696/2018).",
+ "outcome": "The Nejvyšší správní soud annulled the judgment of the Městský soud and parts II, IV and V of the operative part of the programme, remitting the matter to the Ministry, and dismissed the application for the remainder. It held that the reviewing court must examine whether the authority included, in good faith, all essential measures available and whether their implementation over time is likely to achieve the limit values, reviewing the final deadline only for arbitrariness or manifest unreasonableness; on that basis it accepted the end-2020 target. The programme was nevertheless deficient: its generic timing (“continuously until 2020”) did not allow its implementation to be monitored and it did not quantify the expected effect of each measure, as required by the Directive read together with Czech law; the Ministry had also failed to give a reasoned response to the conditions of the strategic environmental assessment requiring a timetable and the prioritisation of measures. The Court further doubted that the programme, which binds only State authorities, could reliably ensure its implementation. The judgment was published in the Court’s Collection of Decisions (no. 3696/2018). The Air Protection Act was then amended (Act No. 172/2018), making the programme measures binding on regions and municipalities; after two residents successfully sued the Ministry for failing to issue a complete programme (Městský soud v Praze, 14 May 2020, following Nejvyšší správní soud, 9 As 101/2019), an updated programme for the agglomeration was published on 22 September 2020.",
  "topics": [],
  "sources": [
   {
@@ -24,6 +24,10 @@
   {
    "label": "ELAW – Czech Supreme Administrative Court ruling of 20 December 2017 for Ostrava (English translation)",
    "url": "https://elaw.org/czech-supreme-court-ruling-20-december-2017-for-ostrava"
+  },
+  {
+   "label": "Ministry of the Environment – Bulletin of September 2020 (updated programme for agglomeration CZ08A)",
+   "url": "https://www.mzp.gov.cz/system/files/2024-11/OOO-Vestnik_zari_2020-200922.pdf"
   }
  ]
 }

@@ -14,12 +14,28 @@
  },
  "docket": "BVerwG 7 C 26.16; 7 C 30.17",
  "description": "Actions brought by the NGO Deutsche Umwelthilfe (DUH) against the Länder of Baden-Württemberg (Stuttgart) and Nordrhein-Westfalen (Düsseldorf) over the continued exceedance of the annual NO2 limit value in numerous German cities. At issue was whether the air quality plans in force complied with Directive 2008/50/EC and the Bundes-Immissionsschutzgesetz and whether it was lawful to impose traffic bans on diesel vehicles.",
- "outcome": "The Bundesverwaltungsgericht held that traffic bans (Fahrverbote) on diesel vehicles are permissible by way of exception: where they are the only suitable measure to comply “in the shortest possible time” with the EU NO2 limits, they must be adopted, subject to proportionality (phased introduction, no bans on Euro 5 diesel vehicles before 1 September 2019, exemptions). Low-emission zones (Umweltzonen) had existed since 2008; following the judgment, diesel bans were introduced in a few cities (Hamburg, Stuttgart, Darmstadt, Berlin, Munich), while in Frankfurt the ban never entered into force, having been annulled by the Hessian Higher Administrative Court (VGH Kassel) on 10 December 2019.",
+ "outcome": "The Bundesverwaltungsgericht held that traffic bans (Fahrverbote) on diesel vehicles are permissible by way of exception: where they are the only suitable measure to comply “in the shortest possible time” with the EU NO2 limits, they must be adopted, subject to proportionality (phased introduction, no bans on Euro 5 diesel vehicles before 1 September 2019, exemptions). Low-emission zones (Umweltzonen) had existed since 2008; following the judgment, diesel bans were introduced in a few cities (Hamburg, Stuttgart, Darmstadt, Berlin, Munich), while in Frankfurt the ban never entered into force, having been annulled by the Hessian Higher Administrative Court (VGH Kassel) on 10 December 2019. In the two cities concerned by the judgment, the Düsseldorf dispute ended with a settlement in June 2021 without driving bans, the NO2 limit having been met in 2020, while in Stuttgart a zonal ban on Euro 5 diesel vehicles has applied since 1 July 2020 in addition to the city-wide ban on Euro 4 and older diesel vehicles in force since 1 January 2019. Berlin (in 2021 and 2022) and Hamburg (2023) later lifted their bans once the limit value was met.",
  "topics": [],
  "sources": [
   {
    "label": "bverwg.de",
    "url": "https://www.bverwg.de/pm/2018/9"
+  },
+  {
+   "label": "Land Nordrhein-Westfalen – settlement with the City of Düsseldorf and DUH (14 June 2021)",
+   "url": "https://www.land.nrw/pressemitteilung/land-nordrhein-westfalen-stadt-duesseldorf-und-duh-schliessen-vergleich-zur"
+  },
+  {
+   "label": "City of Stuttgart – diesel traffic bans",
+   "url": "https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselverkehrsverbot.php"
+  },
+  {
+   "label": "Hamburg – end of the diesel restrictions (13 September 2023)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/2023-09-13-bukea-luftreinhalteplan-235376"
+  },
+  {
+   "label": "Berlin Senate – lifting of diesel bans on four streets (25 May 2021)",
+   "url": "https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2021/pressemitteilung.1087714.php"
   }
  ]
 }

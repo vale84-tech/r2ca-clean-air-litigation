@@ -14,7 +14,7 @@
  },
  "docket": "II SA/Kr 573/16; II OSK 2671/16; SK 23/17",
  "description": "Constitutional complaint brought, with the support of the Frank Bold foundation, by a resident of Zakopane whose challenge to the air quality programme for the Małopolska voivodeship had been rejected by the administrative courts for lack of standing. Under Article 90(1) of the Voivodeship Self-Government Act, as interpreted by the courts, a person challenging a provision of an air quality programme must show that it directly, objectively and actually infringes his or her legal interest, which in practice prevents residents seeking a more effective programme from challenging it.",
- "outcome": "The Trybunał Konstytucyjny held that Article 90(1) of the Voivodeship Self-Government Act, so interpreted, is consistent with Articles 45(1) and 77(2) of the Constitution (right to a court). In its reasoning it noted, however, that this interpretation is inconsistent with the case law of the CJEU and that the law should be amended. Frank Bold and ClientEarth then brought the matter before the European Court of Human Rights.",
+ "outcome": "The Trybunał Konstytucyjny held that Article 90(1) of the Voivodeship Self-Government Act, so interpreted, is consistent with Articles 45(1) and 77(2) of the Constitution (right to a court). In its reasoning it noted, however, that this interpretation is inconsistent with the case law of the CJEU and that the law should be amended. Frank Bold and ClientEarth then brought the matter before the European Court of Human Rights, which in May 2025 communicated six applications against Poland on the impossibility of challenging air protection programmes. The European Commission also brought an infringement action against Poland before the CJEU on the same issue (lodged on 5 December 2025). A law allowing residents and environmental organisations to challenge air protection programmes was passed by Parliament in the summer of 2026 but vetoed by the President on 28 August 2026.",
  "topics": [],
  "sources": [
   {
@@ -28,6 +28,18 @@
   {
    "label": "OKO.press – “Poles cannot challenge defective anti-smog rules: a complaint to the ECtHR”",
    "url": "https://oko.press/polacy-nie-moga-zaskarzac-wadliwych-przepisow-antysmogowych-jest-skarga-do-etpcz"
+  },
+  {
+   "label": "Benchmark.pl – the ECtHR takes up six smog complaints against Poland (May 2025)",
+   "url": "https://www.benchmark.pl/szesc-skarg-o-smog-trybunal-w-strasburgu-zajmie-sie-polska-7265608905310785a"
+  },
+  {
+   "label": "Sejm – legislative process on print no. 2778 (amendment of the Environmental Protection Law)",
+   "url": "https://api.sejm.gov.pl/sejm/term10/processes/2778"
+  },
+  {
+   "label": "Sejm – print no. 3069 (President’s request to reconsider the law)",
+   "url": "https://api.sejm.gov.pl/sejm/term10/prints/3069"
   }
  ]
 }
